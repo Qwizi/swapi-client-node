@@ -1,0 +1,38 @@
+{
+  "name": "swapi-client",
+  "version": "0.0.1",
+  "description": "API client for Serwis Planner - Node.js version",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "scripts": {
+    "test": "node tests/simpleQueryBuilderTest.js",
+    "example": "node examples/basicUsage.js"
+  },
+  "keywords": [
+    "api",
+    "client",
+    "serwis-planner",
+    "http",
+    "rest"
+  ],
+  "author": "Adrian 'Qwizi' Ciołek <ciolek.adrian@proton.me>",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qwizi/swapi-client-node"
+  },
+  "bugs": {
+    "url": "https://github.com/qwizi/swapi-client-node/issues"
+  },
+  "homepage": "https://github.com/qwizi/swapi-client-node#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
